@@ -1,0 +1,1 @@
+No personal data of the user is collected and/or shared by weaOTP.
